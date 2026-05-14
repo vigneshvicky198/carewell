@@ -1,21 +1,22 @@
-import ContactSection from "./components/ContactSection";
-import FeatureCards from "./components/FeatureCards";
+import {BrowserRouter, Routes,Route} from "react-router-dom"
 import Footer from "./components/Footer";
-import Header from "./components/Header";
-import HeroSection from "./components/HeroSection";
-import TestimonialsCarousel from "./components/TestimonialsCarousel";
+import Navbar from "./components/Navbar";
+import Home from "./components/Home";
+import ContactSection from "./components/ContactSection";
 
-const SmartCareApp: React.FC = () => {
+const App: React.FC = () => {
   return (
     <div className="min-h-screen bg-white">
-      <Header />
-      <HeroSection/>
-      <FeatureCards />
-      <TestimonialsCarousel />
-      <ContactSection />
+      <BrowserRouter>
+      <Navbar/>
+      <Routes>
+        <Route path="/" element={<Home/>}/>
+        <Route path="contact" element={<ContactSection/>}/>
+      </Routes>
       <Footer />
+      </BrowserRouter>      
     </div>
   );
 };
 
-export default SmartCareApp;
+export default App;

@@ -9,7 +9,7 @@ const Footer: React.FC = () => {
           <div className="col-span-1 md:col-span-2">
             <div className="flex items-center space-x-2 mb-4">
               <Heart className="h-8 w-8 text-blue-400" />
-              <span className="text-2xl font-bold">SmartCare</span>
+              <span className="text-2xl font-bold">Carewell</span>
             </div>
             <p className="text-blue-200 mb-6 max-w-md">
               Providing world-class healthcare services with compassion, expertise, 
@@ -38,7 +38,7 @@ const Footer: React.FC = () => {
             </ul>
           </div>
           
-          <div>
+          {/* <div>
             <h4 className="text-lg font-semibold mb-4">Services</h4>
             <ul className="space-y-2 text-blue-200">
               <li><a href="#" className="hover:text-white transition-colors">Emergency Care</a></li>
@@ -46,11 +46,11 @@ const Footer: React.FC = () => {
               <li><a href="#" className="hover:text-white transition-colors">Cardiology</a></li>
               <li><a href="#" className="hover:text-white transition-colors">Pediatrics</a></li>
             </ul>
-          </div>
+          </div> */}
         </div>
         
         <div className="border-t border-blue-800 mt-8 pt-8 text-center text-blue-200">
-          <p>&copy; 2025 SmartCare Hospital. All rights reserved. | Privacy Policy | Terms of Service</p>
+          <p>&copy; 2025 Carewell Hospital. All rights reserved. | Privacy Policy | Terms of Service</p>
         </div>
       </div>
     </footer>

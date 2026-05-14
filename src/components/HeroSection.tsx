@@ -43,7 +43,7 @@ const HeroSection: React.FC = () => {
                 </div>
                 <div className="bg-white rounded-2xl p-6 shadow-lg">
                   <Heart className="h-12 w-12 text-blue-600 mx-auto mb-4" />
-                  <h3 className="font-bold text-gray-800 mb-2">Compassion</h3>
+                  <h3 className="font-bold text-gray-800 mb-2">Trust</h3>
                   <p className="text-sm text-gray-600">Patient-centered</p>
                 </div>
               </div>

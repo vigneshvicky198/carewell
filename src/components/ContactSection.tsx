@@ -51,7 +51,7 @@ const ContactSection: React.FC = () => {
                   </div>
                   <div>
                     <p className="font-semibold">Emergency</p>
-                    <p className="opacity-90">+91 911-SMARTCARE</p>
+                    <p className="opacity-90"></p>
                   </div>
                 </div>
                 
@@ -61,7 +61,7 @@ const ContactSection: React.FC = () => {
                   </div>
                   <div>
                     <p className="font-semibold">Email</p>
-                    <p className="opacity-90">info@smartcare.com</p>
+                    <p className="opacity-90"></p>
                   </div>
                 </div>
                 
@@ -71,7 +71,7 @@ const ContactSection: React.FC = () => {
                   </div>
                   <div>
                     <p className="font-semibold">Address</p>
-                    <p className="opacity-90">123 Healthcare Avenue<br />Medical District, Delhi 110001</p>
+                    <p className="opacity-90"><br /></p>
                   </div>
                 </div>
               </div>
@@ -80,8 +80,8 @@ const ContactSection: React.FC = () => {
                 <h4 className="font-semibold mb-4">Working Hours</h4>
                 <div className="space-y-2 text-sm opacity-90">
                   <p>Emergency: 24/7</p>
-                  <p>OPD: Mon-Sat 8:00 AM - 8:00 PM</p>
-                  <p>Sunday: 9:00 AM - 5:00 PM</p>
+                  <p></p>
+                  <p></p>
                 </div>
               </div>
             </div>
